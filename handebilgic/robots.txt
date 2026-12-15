@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://bilgicaliman.av.tr/sitemap.xml
