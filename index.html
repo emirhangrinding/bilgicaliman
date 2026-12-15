@@ -208,6 +208,11 @@
     .social a { width: 38px; height: 38px; border: 1px solid rgba(255,255,255,.18); display: grid; place-items: center; transition: .2s; }
     .social a:hover { border-color: var(--gold); background: var(--gold); }
     .social svg { width: 16px; height: 16px; fill: #fff; }
+    .social a.with-label { width: auto; padding: 0 16px; gap: 10px; display: inline-flex; align-items: center; color: #fff; font-size: .85rem; letter-spacing: .04em; }
+    .about-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; }
+    .li-link { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); font-size: .9rem; font-weight: 500; border-bottom: 1px solid var(--gold); padding-bottom: 2px; }
+    .li-link svg { width: 18px; height: 18px; fill: #0a66c2; }
+    .li-link:hover { color: var(--gold); }
 
     .wa-float { position: fixed; right: 22px; bottom: 22px; width: 56px; height: 56px; border-radius: 50%; background: #25d366; display: grid; place-items: center; box-shadow: 0 8px 24px rgba(0,0,0,.25); z-index: 40; transition: transform .2s; }
     .wa-float:hover { transform: scale(1.08); }
@@ -308,7 +313,10 @@
             <div><strong>TR · EN</strong><span>Danışmanlık dili</span></div>
             <div class="full"><strong><a href="tel:+905322820219">0532 282 02 19</a></strong><span>Telefon</span></div>
           </div>
-          <a href="#iletisim" class="btn">İletişime Geçin</a>
+          <div class="about-actions">
+            <a href="#iletisim" class="btn">İletişime Geçin</a>
+            <a href="https://www.linkedin.com/in/hande-bilgi%C3%A7-aliman-689338214/" target="_blank" rel="noopener" class="li-link"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg>LinkedIn profilim</a>
+          </div>
         </div>
       </div>
     </section>
@@ -457,6 +465,10 @@
               <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
               <div><b>Çalışma Saatleri</b>Pzt – Cum, 09:00 – 18:00</div>
             </li>
+            <li>
+              <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10.5V17M8 7.2v.1M11.5 17v-6.5M11.5 13.5c0-1.7 1-3 2.5-3s2.5 1 2.5 3V17"/></svg>
+              <div><b>LinkedIn</b><a href="https://www.linkedin.com/in/hande-bilgi%C3%A7-aliman-689338214/" target="_blank" rel="noopener">Hande Bilgiç Aliman</a></div>
+            </li>
           </ul>
         </div>
         <form class="reveal" id="contact-form">
@@ -496,7 +508,7 @@
           <a href="#" class="logo"><span class="logo-mark">HBA</span><span class="logo-text">Hande Bilgiç Aliman<small>Avukat</small></span></a>
           <p class="foot-about">İstanbul 1 No.lu Barosu · Sicil No: 84034<br>TBB Sicil No: 209570<br>Bireysel ve kurumsal müvekkillere dava takibi ve hukuki danışmanlık hizmeti.</p>
           <div class="social">
-            <a href="https://www.linkedin.com/in/hande-bilgi%C3%A7-aliman-689338214/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg></a>
+            <a href="https://www.linkedin.com/in/hande-bilgi%C3%A7-aliman-689338214/" target="_blank" rel="noopener" class="with-label"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg>LinkedIn</a>
           </div>
         </div>
         <div>
